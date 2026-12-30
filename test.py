@@ -17,3 +17,4 @@ print("PREDICT:", requests.post(f"{BASE}/predict", json={
     "log_content": "Back-off restarting failed container",
     "repo_name": "payment-api"
 }).json())
+
